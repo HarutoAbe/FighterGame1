@@ -21,8 +21,6 @@ public class EnemyManager : SingletonMonoBehaviour<EnemyManager>
         enemyManagerInstance = this;
     }
 
-
-
     /// <summary>
     /// 敵をマネージャに登録するメソッド
     /// </summary>

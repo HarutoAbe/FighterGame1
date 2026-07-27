@@ -4,13 +4,18 @@ using UnityEngine.SceneManagement;
 /// <summary>
 /// シーン遷移の処理をまとめておくクラス
 /// </summary>
-public class SceneChanger : MonoBehaviour
+public class SceneChanger : SingletonMonoBehaviour<SceneChanger>
 {
     public static SceneChanger sceneChangerInstance;
 
-    private void Awake()
+    protected void Awake()
     {
-        sceneChangerInstance = this;
+        if (!CheckInstance())
+        {
+            return;
+        }
+
+        DontDestroyOnLoad(gameObject);
     }
 
     /// <summary>

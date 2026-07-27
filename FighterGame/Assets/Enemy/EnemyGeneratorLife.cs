@@ -47,8 +47,7 @@ public class EnemyGeneratorLife : MonoBehaviour
         if(currentenemyGeneratorLife <= 0)
         {
             // クリアシーン
-            SceneManager.LoadScene("ClearScene");
-        }
+            SceneChanger.Instance.SceneLoadClear();        }
 
         // 50以下で瀕死。赤色のゲージに変更
         if(currentenemyGeneratorLife <= 100)

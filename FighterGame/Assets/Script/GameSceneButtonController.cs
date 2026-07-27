@@ -12,11 +12,11 @@ public class GameSceneButtonController : MonoBehaviour
     {
         if (number == 0)
         {
-            SceneManager.LoadScene("SampleScene");
+           SceneChanger.Instance.SceneLoadMainGame();
         }
         else if (number == 1)
         {
-            SceneManager.LoadScene("Title");
+            SceneChanger.Instance.SceneLoadTitle();
         }
     }
 }

@@ -65,7 +65,7 @@ public class PlayerController : MonoBehaviour
         //マネージャーを使いたい
         if (currentPlayerHP <= 0)
         {
-            SceneChanger.sceneChangerInstance.SceneLoadGameOver();
+            SceneChanger.Instance.SceneLoadGameOver();
         }
         // 体力ゲージのUI更新
         UIManager.Instance.SetPlayerHPGauge(currentPlayerHP, maxPlayerHP, dyingPlayerHP);

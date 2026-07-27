@@ -66,7 +66,8 @@ public class AllButtonController : MonoBehaviour
         }
         else if (number == 2)
         {
-            SceneManager.LoadScene(SceneList.Instance.MAINGAME_SCENE);
+            SceneChanger.Instance.SceneLoadMainGame();
+            //SceneManager.LoadScene(SceneList.Instance.MAINGAME_SCENE);
         }
 
 
