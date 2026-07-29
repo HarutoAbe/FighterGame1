@@ -5,8 +5,7 @@ using UnityEngine;
 /// </summary>
 public class PlayerSkill : MonoBehaviour
 {
-    // エネミーマネージャーからキル数持ってきて
-
+   
     // キルのノルマ
     private readonly int KILL_QUOTA = 10;
 

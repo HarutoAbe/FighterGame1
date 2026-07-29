@@ -1,9 +1,12 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// 敵のマネージャークラス
+/// </summary>
 public class EnemyManager : SingletonMonoBehaviour<EnemyManager>
 {
-    // GameDirectorとの互換性を図る、スキルカウントの実装
+    
 
     // インスタンス作成
     public static EnemyManager enemyManagerInstance;
