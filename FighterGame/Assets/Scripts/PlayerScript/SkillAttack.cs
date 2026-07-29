@@ -43,7 +43,7 @@ public class SkillAttack : MonoBehaviour
         }
     }
 
-    public void nTriggerExit(Collider other)
+    public void OnTriggerExit(Collider other)
     {
         if(other.gameObject.CompareTag("Enemy"))
         {
