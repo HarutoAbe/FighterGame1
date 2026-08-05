@@ -54,19 +54,19 @@ public class EnemySight : MonoBehaviour
             if (!playerController.isUnrivaled)
             {
 
-                // マジックナンバー
+                // ダメージ処理
                 if (attackCoolTime >= coolTimeRange)
                 {
                     if (!enemyHouseLife.isDying)
                     {
-                        // マジックナンバー
+                        
                         playerController.currentPlayerHP -= attackDamage;
                     }
                     else
                     {
-                        // マジックナンバー
+                        
                         playerController.currentPlayerHP -= attackDamageDying;
-                        ;
+                        
                     }
 
                     attackCoolTime = 0;

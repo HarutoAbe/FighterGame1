@@ -8,9 +8,6 @@ using UnityEngine.UI;
 /// </summary>
 public class EnemyController : MonoBehaviour
 {
-
-    // シングルトン使えば良かった！！！
-
     [Header("PlayerControllerを取得")]
     [SerializeField] private PlayerController playerController = null;
 
@@ -104,10 +101,6 @@ public class EnemyController : MonoBehaviour
 
         // 敵が死んだかどうかチェック
         EnemyDead();
-
-
-
-        //Debug.Log(fdjsa);
     }
 
     /// <summary>
@@ -124,7 +117,7 @@ public class EnemyController : MonoBehaviour
         // 自分のHPゲージだけ更新
         if (unitHPGauge != null)
         {
-            unitHPGauge.SetUnitGaugeRatio( (int)currentEnemyHP, (int)enemyStatus.maxEnemyHP, dyingEnemyHP);
+            unitHPGauge.SetUnitGaugeRatio((int)currentEnemyHP, (int)enemyStatus.maxEnemyHP, dyingEnemyHP);
         }
 
         // 吹っ飛ばし
@@ -142,13 +135,13 @@ public class EnemyController : MonoBehaviour
         // 敵死
         if (currentEnemyHP <= 0)
         {
-            EnemyManager.enemyManagerInstance.EnemyKilled(this);
+            EnemyManager.Instance.EnemyKilled(this);
 
             Debug.Log("死んだ");
             Destroy(gameObject);
         }
     }
-       
+
     /// <summary>
     /// 当たり判定メソッド
     /// </summary>

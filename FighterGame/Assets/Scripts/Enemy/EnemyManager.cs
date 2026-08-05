@@ -6,11 +6,6 @@ using UnityEngine;
 /// </summary>
 public class EnemyManager : SingletonMonoBehaviour<EnemyManager>
 {
-    
-
-    // インスタンス作成
-    public static EnemyManager enemyManagerInstance;
-
     private List<EnemyController> enemies = new List<EnemyController>();
 
     [Header("キルされた敵のカウント")]
@@ -18,11 +13,6 @@ public class EnemyManager : SingletonMonoBehaviour<EnemyManager>
 
     [Header("スキル使用回数を増やすためのキルカウント")]
     [SerializeField] public int skillKillCount = 0;
-
-    private void Awake()
-    {
-        enemyManagerInstance = this;
-    }
 
     /// <summary>
     /// 敵をマネージャに登録するメソッド

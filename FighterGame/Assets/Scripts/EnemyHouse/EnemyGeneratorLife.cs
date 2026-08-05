@@ -24,7 +24,7 @@ public class EnemyGeneratorLife : MonoBehaviour
     [SerializeField] public bool isDying = false;
 
    /// <summary>
-   /// 
+   /// ‰Šú‰»
    /// </summary>
     private void Start()
     {
