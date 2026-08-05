@@ -28,7 +28,7 @@ public class GameDirector : MonoBehaviour
 
     private void TextUpdate()
     {
-        killCount.text = "倒した数：" + EnemyManager.enemyManagerInstance.killedEnemyCount.ToString() + "人";
+        killCount.text = "倒した数：" + EnemyManager.Instance.killedEnemyCount.ToString() + "人";
         skillAvaibale.text = "スキルの使用可能数：" + skillAvaibaleCount + "回";
 
     }
